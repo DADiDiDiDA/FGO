@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1795310559297,
+            "lastSyncTime": 1797853157347,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\FGO\\assets\\resource\\pipeline\\返回主界面.json",
             "savedViewport": {
-                "x": -697,
-                "y": -858,
-                "zoom": 0.64
+                "x": -164,
+                "y": 412,
+                "zoom": 0.33
             },
             "filename": "返回主界面",
             "version": "v2.1.1"
@@ -68,11 +68,12 @@
                 "all_of": [
                     "判断是否在主界面-方法一",
                     "判断是否在主界面-方法二",
-                    "判断是否在主界面-方法三"
+                    "判断是否在主界面-方法三",
+                    "判断是否在主界面-方法四"
                 ]
             }
         },
-        "post_delay": 5000,
+        "post_delay": 7000,
         "next": [
             "判断是否在主界面-第二次",
             "返回主界面开始"
@@ -127,8 +128,8 @@
         "post_delay": 2500,
         "$__mpe_code": {
             "position": {
-                "x": 3111,
-                "y": -1449
+                "x": 2866,
+                "y": -1480
             }
         }
     },
@@ -151,7 +152,7 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 2707,
+                "x": 2565,
                 "y": -1463
             }
         }
@@ -164,7 +165,8 @@
                 "all_of": [
                     "判断是否在主界面-方法一",
                     "判断是否在主界面-方法二",
-                    "判断是否在主界面-方法三"
+                    "判断是否在主界面-方法三",
+                    "判断是否在主界面-方法四"
                 ]
             }
         },
@@ -593,6 +595,31 @@
             "position": {
                 "x": 2187,
                 "y": 1054
+            }
+        }
+    },
+    "判断是否在主界面-方法四": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    203,
+                    547,
+                    212,
+                    69
+                ],
+                "template": [
+                    "圣晶石图标.png"
+                ],
+                "green_mask": true
+            }
+        },
+        "post_delay": 2500,
+        "$__mpe_code": {
+            "position": {
+                "x": 3169,
+                "y": -1460
             }
         }
     }
