@@ -3,7 +3,7 @@
     "name": "FGO",
     "label": "命运-冠位指定",
     "description": "《命运-冠位指定》自动化脚本：基于 MaaFramework，覆盖日常任务、邮箱与体力刷取",
-    "version": "1.2.3",
+    "version": "1.2.6",
     "controller": [
         {
             "name": "安卓端",
