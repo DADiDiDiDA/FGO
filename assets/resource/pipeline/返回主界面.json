@@ -3,17 +3,17 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1797853157347,
+            "lastSyncTime": 1798769898665,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\FGO\\assets\\resource\\pipeline\\返回主界面.json",
             "savedViewport": {
-                "x": -164,
-                "y": 412,
-                "zoom": 0.33
+                "x": -786,
+                "y": 613,
+                "zoom": 0.64
             },
             "filename": "返回主界面",
-            "version": "v2.1.1"
+            "version": "v2.3.0"
         }
     },
     "$__mpe_anchor_启动游戏一次_返回主界面": {
@@ -80,8 +80,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2199,
-                "y": -381
+                "x": 2183,
+                "y": -407
             }
         }
     },
@@ -154,6 +154,31 @@
             "position": {
                 "x": 2565,
                 "y": -1463
+            }
+        }
+    },
+    "判断是否在主界面-方法四": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    203,
+                    547,
+                    212,
+                    69
+                ],
+                "template": [
+                    "圣晶石图标.png"
+                ],
+                "green_mask": true
+            }
+        },
+        "post_delay": 2500,
+        "$__mpe_code": {
+            "position": {
+                "x": 3169,
+                "y": -1460
             }
         }
     },
@@ -446,7 +471,8 @@
                     116
                 ],
                 "expected": [
-                    "关闭"
+                    "关闭",
+                    "抽签"
                 ]
             }
         },
@@ -595,31 +621,6 @@
             "position": {
                 "x": 2187,
                 "y": 1054
-            }
-        }
-    },
-    "判断是否在主界面-方法四": {
-        "max_hit": 25,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    203,
-                    547,
-                    212,
-                    69
-                ],
-                "template": [
-                    "圣晶石图标.png"
-                ],
-                "green_mask": true
-            }
-        },
-        "post_delay": 2500,
-        "$__mpe_code": {
-            "position": {
-                "x": 3169,
-                "y": -1460
             }
         }
     }
